@@ -18,7 +18,7 @@ To resolve this issue, find the file on your computer, right-click and select "P
 
 If you consistently save the template is a specific folder, or access via a GitHub repository clone, you can follow the "Add a new Trusted Location" on this page: https://www.automateexcel.com/macros/enable-macros/
 
-## Template VBA Code
+## Form VBA Code
 
 Copy of the VBA code in the Excel Template for users to reference to confirm it is safe.
 
